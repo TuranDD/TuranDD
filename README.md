@@ -1,3 +1,5 @@
+![Contribution Snake](https://raw.githubusercontent.com/TuranDD/TuranDD/output/github-contribution-grid-snake-dark.svg)
+
 ### Ahmet Turan Demirbaş
 
 I am a Computer Engineering student at Sakarya University of Applied Sciences. I develop projects in embedded software, computer vision, robotic systems, and algorithmic design, while also writing analytical essays across sociology, economics, and philosophy.
