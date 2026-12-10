@@ -1,24 +1,22 @@
-![Katkı Yılanı](https://raw.githubusercontent.com/TuranDD/TuranDD/output/github-contribution-grid-snake-dark.svg)
-
 ### Ahmet Turan Demirbaş
 
-Sakarya Uygulamalı Bilimler Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Gömülü yazılım, görüntü işleme, robotik sistemler ve algoritma tasarımı alanlarında projeler geliştiriyor; aynı zamanda sosyoloji, iktisat ve felsefe ekseninde analitik denemeler yazıyorum.
+I am a Computer Engineering student at Sakarya University of Applied Sciences. I develop projects in embedded software, computer vision, robotic systems, and algorithmic design, while also writing analytical essays across sociology, economics, and philosophy.
 
 ---
 
-#### Yetkinlikler & Araçlar
+#### Skills & Tools
 
-[![Araçlar](https://skillicons.dev/icons?i=c,cs,python,html,css,js,opencv,arduino,linux&theme=dark)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=c,cs,python,html,css,js,opencv,arduino,linux&theme=dark)](https://skillicons.dev)
 
-* **Yazılım & Mimari:** C, C#, Python ile yazılım geliştirme; nesne yönelimli programlama (OOP), manuel algoritma tasarımı, sistem tasarımı ve hata ayıklama (debugging)
-* **Web Geliştirme:** HTML, CSS ve JavaScript ile editoryal arayüz ve dinamik web projeleri geliştirme
-* **Gömülü Sistemler & Robotik:** Elektronik, donanım-yazılım entegrasyonu, görüntü işleme modelleri ve saha projeleri (TEKNOFEST, TÜBİTAK, Sivas AI HACKATHON'25, Teknofikir, MEB Robot — SKYHARVEST & ToTTech)
-* **Çalışma Disiplini & Yazarlık:** Analitik problem çözme, ekip çalışması ve kriz yönetimi; Türk Devrim Dergisi bünyesinde yazarlık ve editoryal medya yönetimi
+* **Software & Architecture:** Software development in C, C#, and Python; object-oriented programming (OOP), manual algorithm design, system design, and debugging
+* **Web Development:** Building editorial interfaces and dynamic web projects with HTML, CSS, and JavaScript
+* **Embedded Systems & Robotics:** Electronics, hardware-software integration, computer vision models, and field projects (TEKNOFEST, TÜBİTAK, Sivas AI HACKATHON'25, Teknofikir, MEB Robot — SKYHARVEST & ToTTech)
+* **Work Discipline & Writing:** Analytical problem-solving, teamwork, and crisis management; writing and editorial media management at Türk Devrim Dergisi
 
 ---
 
-#### GitHub Katkı Özeti
+#### GitHub Contribution Summary
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=TuranDD&theme=dark&hide_border=true)
 
-![Profil Ziyaretçi Sayacı](https://komarev.com/ghpvc/?username=TuranDD&label=Profil+G%C3%B6r%C3%BCnt%C3%BClenmesi&color=2f363d&style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=TuranDD&label=Profile+Views&color=2f363d&style=flat-square)
