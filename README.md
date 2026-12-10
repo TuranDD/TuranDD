@@ -1,3 +1,5 @@
+![Katkı Yılanı](https://raw.githubusercontent.com/TuranDD/TuranDD/output/github-contribution-grid-snake-dark.svg)
+
 ### Ahmet Turan Demirbaş
 
 Sakarya Uygulamalı Bilimler Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Gömülü yazılım, görüntü işleme, robotik sistemler ve algoritma tasarımı alanlarında projeler geliştiriyor; aynı zamanda sosyoloji, iktisat ve felsefe ekseninde analitik denemeler yazıyorum.
