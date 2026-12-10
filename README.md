@@ -1,20 +1,21 @@
-### Turan Demirbaş
+### Ahmet Turan Demirbaş
 
-Sakarya Uygulamalı Bilimler Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Gömülü sistemler, görüntü işleme, robotik kodlama ve algoritma tasarımı alanlarında projeler geliştiriyor; aynı zamanda sosyoloji, iktisat ve felsefe ekseninde analitik denemeler yazıyorum.
-
----
-
-#### Odak Alanları & Teknolojiler
-
-[![Yetenekler](https://skillicons.dev/icons?i=c,cpp,python,opencv,linux,git&theme=dark)](https://skillicons.dev)
-
-* **Gömülü Sistemler & Robotik:** Donanım-yazılım entegrasyonu, saha sistem tasarımı ve hata ayıklama (TEKNOFEST, TÜBİTAK, MEB Robot deneyimi)
-* **Görüntü İşleme & Algoritma:** Nesne tespiti modelleri, manuel algoritma tasarımı ve nesne yönelimli programlama
-* **Yazarlık & Editoryal Çalışmalar:** Türk Devrim Dergisi bünyesinde yazarlık ve medya tasarımı
+Sakarya Uygulamalı Bilimler Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Gömülü yazılım, görüntü işleme, robotik sistemler ve algoritma tasarımı alanlarında projeler geliştiriyor; aynı zamanda sosyoloji, iktisat ve felsefe ekseninde analitik denemeler yazıyorum.
 
 ---
 
-#### GitHub İstatistikleri
+#### Yetkinlikler & Araçlar
 
-![GitHub İstatistikleri](https://github-readme-stats.vercel.app/api?username=TuranDD&show_icons=true&theme=midnight-purple&hide_border=true)
-![En Çok Kullanılan Diller](https://github-readme-stats.vercel.app/api/top-langs/?username=TuranDD&layout=compact&theme=midnight-purple&hide_border=true)
+[![Araçlar](https://skillicons.dev/icons?i=c,cpp,cs,python,opencv,arduino,linux,git&theme=dark)](https://skillicons.dev)
+
+* **Yazılım & Mimari:** C, C++, C#, Python ile yazılım geliştirme; nesne yönelimli programlama (OOP), manuel algoritma tasarımı, sistem tasarımı ve hata ayıklama (debugging)
+* **Gömülü Sistemler & Robotik:** Elektronik, donanım-yazılım entegrasyonu, görüntü işleme modelleri ve saha projeleri (TEKNOFEST, TÜBİTAK, Sivas AI HACKATHON'25, Teknofikir, MEB Robot — SKYHARVEST & ToTTech)
+* **Çalışma Disiplini & Yazarlık:** Analitik problem çözme, ekip çalışması ve kriz yönetimi; Türk Devrim Dergisi bünyesinde yazarlık ve editoryal medya yönetimi
+
+---
+
+#### GitHub Katkı Özeti
+
+![GitHub Streak](https://streak-stats.demolab.com?user=TuranDD&theme=dark&hide_border=true)
+
+![Profil Ziyaretçi Sayacı](https://komarev.com/ghpvc/?username=TuranDD&label=Profil+G%C3%B6r%C3%BCnt%C3%BClenmesi&color=2f363d&style=flat-square)
