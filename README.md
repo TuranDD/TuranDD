@@ -40,21 +40,6 @@ I build software at the intersection of embedded systems, computer vision, algor
       <img src="https://img.shields.io/badge/Embedded-111827?style=flat-square" />
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔹 <a href="https://github.com/TuranDD">Editorial Portfolio & Essays</a></h3>
-      <p>Personal web platform designed with a 19th-century Romantic aesthetic to showcase software projects and analytical essays.</p>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔹 <a href="https://github.com/TuranDD">Türk Devrim Dergisi</a></h3>
-      <p>Author and Design & Media Affairs Manager; producing historical-sociological articles and visual editorial publications.</p>
-      <img src="https://img.shields.io/badge/Editorial-8B0000?style=flat-square" />
-      <img src="https://img.shields.io/badge/Media_Design-1F2937?style=flat-square" />
-    </td>
-  </tr>
 </table>
 
 ---
